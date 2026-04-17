@@ -1,0 +1,1 @@
+All notes link: https://www.notion.so/ipritam/Backend-SK-3433934632d280fe956efcffd8b7ac3c

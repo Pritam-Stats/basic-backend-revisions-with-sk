@@ -1,0 +1,1 @@
+export const apple = {color: "red", name : "apple"}

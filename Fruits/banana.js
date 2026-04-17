@@ -1,0 +1,1 @@
+export const banana = { color: "yellow", name: "banana" };
