@@ -1,9 +1,23 @@
 import express from "express";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
+// console.log(fileURLToPath(import.meta.url))  //present file
+// console.log(path.dirname(fileURLToPath(import.meta.url)))    #present folder
+
+// console.log(path.join(__dirname, "/views"));
 
 const app = express();
 
+app.use(express.static(path.join(__dirname, "/public/css")))
+
+app.use(express.static(path.join(path.dirname(fileURLToPath(import.meta.url)), "/public/js")))
+
+
 app.set("view engine", "ejs");
+
+app.set("views", path.join(__dirname, "/views"))
 
 app.get("/", (req, res) => {
     res.render("home");     //render automatically look for the views dir
@@ -29,7 +43,6 @@ app.get("/ig/:user", (req, res) => {
 
   
 })
-
 
 
 app.listen(3000, () => {

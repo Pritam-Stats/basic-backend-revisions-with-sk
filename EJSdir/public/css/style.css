@@ -1,0 +1,19 @@
+body {
+    background-color: beige;
+}
+
+img {
+    height: 150px;
+    width: auto;
+}
+
+#footer {
+    background-color: rgb(2, 2, 2);
+    border: 1px solid gray;
+    padding: 15px;
+    font-weight: 100;
+    font-family: monospace;
+    color: lightblue;
+    margin-top: 50px;
+    border-radius: 12px;
+}

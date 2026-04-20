@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title><%= user %> </title>
+    <link rel="stylesheet" href="/style.css">
 </head>
 <body>
     <h1>Welcome to the page of @<%= user %> </h1>
@@ -23,6 +24,9 @@
 
 
 </body>
+    
+<script type="module" src="/app.js"></script>
+
+<%- include("sub-templates/footer.ejs") %> 
+
 </html>
-
-
